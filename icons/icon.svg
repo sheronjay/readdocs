@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#0f0f12"/>
+  <g transform="translate(256 270)">
+    <!-- open book -->
+    <path d="M-150 -95 C-100 -118 -45 -116 -8 -88 L-8 112 C-45 86 -100 84 -150 106 Z" fill="#ff2d20"/>
+    <path d="M150 -95 C100 -118 45 -116 8 -88 L8 112 C45 86 100 84 150 106 Z" fill="#ff2d20" opacity="0.82"/>
+    <!-- text lines -->
+    <g stroke="#0f0f12" stroke-width="12" stroke-linecap="round" opacity="0.55">
+      <path d="M-118 -52 C-88 -64 -60 -64 -38 -50"/>
+      <path d="M-118 -10 C-88 -22 -60 -22 -38 -8"/>
+      <path d="M-118 32 C-88 20 -60 20 -38 34"/>
+      <path d="M118 -52 C88 -64 60 -64 38 -50"/>
+      <path d="M118 -10 C88 -22 60 -22 38 -8"/>
+    </g>
+    <!-- bookmark -->
+    <path d="M70 -112 L110 -112 L110 -40 L90 -56 L70 -40 Z" fill="#ffffff"/>
+  </g>
+</svg>

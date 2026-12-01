@@ -1,0 +1,26 @@
+[
+    {
+        "id": "go",
+        "title": "Go",
+        "mode": "ordered",
+        "tiers": [
+            "critical",
+            "important",
+            "useful",
+            "optional"
+        ],
+        "lessons": 582
+    },
+    {
+        "id": "laravel",
+        "title": "Laravel 10.x",
+        "mode": "ordered",
+        "tiers": [
+            "core",
+            "common",
+            "advanced",
+            "niche"
+        ],
+        "lessons": 721
+    }
+]
